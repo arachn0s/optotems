@@ -1,40 +1,68 @@
 # OpTotems
-OpTotems is a custom Minecraft mod built for Minecraft java edition 26.1.2. It adds 3 new custom-made Totems with different cool effects.
-Totem of wolfgang summons 20 tamed wolves with speed, strength and fire resistance which helps them protect you from danger.
-Totem of thunder isn't much useful in combat but it can be used for a cool presence. It summons lightning strikes in all 4 directions 5 blocks away from you when popped.
-Totem of the ghost is a high mobility totem which when popped puts you into spectator mode for 30 seconds (makes you a ghost). It can be used to escape grave danger.
-This mod also changes the default evoker loot table and replaces it with a custom loottable.
-Vanilla Totem of undying - 60%
-Totem of wolfgang - 3%
-Totem of thunder 32%
-Totem of the ghost - 5 percent
+OpTotems is a custom Minecraft mod built for Minecraft Java edition 26.1.2. It adds 3 new custom-made Totems with different cool effects.
+It takes the normal vanilla Totem and gives it special abilities to save you when you're in danger.
+## Features
+- It adds 3 new totems to the game
+- It Changes the Evoker Loot Table so that you can obtain the totems in survival mode
+## The Totems
+
 ### Totem of Wolfgang
-<img width="1920" height="1080" alt="2026-12-18_16 26 48" src="https://github.com/user-attachments/assets/452a311f-a2c7-40d5-964d-b43fe13d1238" /> 
+
+<img width="640" alt="2026-12-18_16 26 48" src="https://github.com/user-attachments/assets/452a311f-a2c7-40d5-964d-b43fe13d1238" /> 
+
+
+When this Totem is popped it immediately summons 20 tamed wolves to your location buffed with strength speed and fire resistance effects to help you defeat your enemies.
+
+
+<img width="640" alt="2026-12-18_16 27 02" src="https://github.com/user-attachments/assets/eeeb9a8d-8a65-4ee7-9e26-13657c9d0a07" />
+
+
+Best for : Clearing a hard duel or outnumbered fights or killing tough boss battles.
 
 ### Totem of Thunder
-<img width="1920" height="1080" alt="2026-12-18_16 27 02" src="https://github.com/user-attachments/assets/eeeb9a8d-8a65-4ee7-9e26-13657c9d0a07" />
+
+<img width="640" alt="2026-12-18_16 27 02" src="https://github.com/user-attachments/assets/eeeb9a8d-8a65-4ee7-9e26-13657c9d0a07" />
+
+Although The totem of thinder isnt made to be good for pvp or fighting it dominates when it comes to aura. It summons 4 lightning bolts 4 block in front of you behind to the right and to the left.
+
+
+<img width="640" alt="2026-12-18_16 31 31_3" src="https://github.com/user-attachments/assets/825b4916-9297-48c6-8279-6b0ca1ffdb72" />
+
+Best for : Making a dramatic Entrance in multiplayer.
 
 ### Totem of the ghost
 
-<img width="1920" height="1080" alt="2026-12-18_16 27 14" src="https://github.com/user-attachments/assets/cee68897-aed7-4bdd-a900-e87aa0cf1130" />
+<img width="640" alt="2026-12-18_16 27 14" src="https://github.com/user-attachments/assets/cee68897-aed7-4bdd-a900-e87aa0cf1130" />
 
-### Effects on popping the totem
 
-#### Totem of wolfgang
-<img width="1920" height="1080" alt="2026-12-18_16 28 42" src="https://github.com/user-attachments/assets/5d273813-8e61-4eab-9e4e-7199e3f708f2" />
+It is the most versatile out of the the 3. It sets your gamemode to spectator essentially making you a ghost for 30 second once popped alowing for a quick escape in a life or death situation. However you can purposefully pop your totem so that u can fly temporarily faster or find caves Easily
 
-#### Totem of thunder
-<img width="1920" height="1080" alt="2026-12-18_16 31 31_3" src="https://github.com/user-attachments/assets/825b4916-9297-48c6-8279-6b0ca1ffdb72" />
 
-#### Totem of the ghost
+<img width="640" alt="2026-12-18_16 33 50" src="https://github.com/user-attachments/assets/18b8cd9f-9877-4f34-9c2e-9e90d36f8bb1" />
 
-<img width="1920" height="1080" alt="2026-12-18_16 33 50" src="https://github.com/user-attachments/assets/18b8cd9f-9877-4f34-9c2e-9e90d36f8bb1" />
+Best for : Escaping trapped rooms, Escaping life or death situations, Finding caves, travelling
+
+## Loot Tables Changes
+
+Instead of always dropping the vanilla totem, the evoker now drops the custom totems too: 
+- Vanilla Totem of Undying : 60% chance
+- Totem of Thunder : 32% chance
+- Totem of wolfgang : 3% chance
+- Totem of the ghost : 5% chance
+(Tip Build a raid farm to farm these totems)
 
 ## Setup
-Dependencies : Fabric Api (https://modrinth.com/mod/fabric-api)
-Minecraft version 26.1.2
-Java version : Java 25
-To use this mod download the jar file from optotems-template-26.1.2[optotems]/releases and copy it into your mod folder along with fabric api.
+
+### Requirments
+- Minecraft  Java Edition version 26.1.2
+- Java 25  (https://adoptium.net/temurin/releases)
+- Mod Loader : Fabric Loader (https://fabricmc.net/use/installer/)
+- Dependencies : Fabric API (https://modrinth.com/mod/fabric-api/versions)
+### Installation guide
+- Install Java 25 and Minecraft version 1.21.11 Fabric
+- Download Fabric API and put it in your minecraft mods folder
+- Download OpTotems and paste it in your minecraft mod folder
+
 ## License
 
 This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
