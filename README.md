@@ -2,8 +2,8 @@
 OpTotems is a custom Minecraft mod built for Minecraft Java edition 26.1.2. It adds 3 new custom-made Totems with different cool effects.
 It takes the normal vanilla Totem and gives it special abilities to save you when you're in danger.
 ## Features
-- It adds 3 new totems to the game
-- It Changes the Evoker Loot Table so that you can obtain the totems in survival mode
+It adds 3 new totems to the game
+It Changes the Evoker Loot Table so that you can obtain the totems in survival mode
 ## The Totems
 
 ### Totem of Wolfgang
@@ -17,7 +17,7 @@ When this Totem is popped it immediately summons 20 tamed wolves to your locatio
 <img width="640" alt="2026-12-18_16 27 02" src="https://github.com/user-attachments/assets/eeeb9a8d-8a65-4ee7-9e26-13657c9d0a07" />
 
 
-Best for : Clearing a hard duel or outnumbered fights or killing tough boss battles.
+What i would use it for : Clearing a hard duel or outnumbered fights or killing hard boss battles like warden or custom modded bosses.
 
 ### Totem of Thunder
 
@@ -28,7 +28,7 @@ Although The totem of thinder isnt made to be good for pvp or fighting it domina
 
 <img width="640" alt="2026-12-18_16 31 31_3" src="https://github.com/user-attachments/assets/825b4916-9297-48c6-8279-6b0ca1ffdb72" />
 
-Best for : Making a dramatic Entrance in multiplayer.
+What i would use it for : Making a dramatic Entrance in multiplayer or in youtube videos.
 
 ### Totem of the ghost
 
@@ -45,24 +45,23 @@ Best for : Escaping trapped rooms, Escaping life or death situations, Finding ca
 ## Loot Tables Changes
 
 Instead of always dropping the vanilla totem, the evoker now drops the custom totems too: 
-- Vanilla Totem of Undying : 60% chance
-- Totem of Thunder : 32% chance
-- Totem of wolfgang : 3% chance
-- Totem of the ghost : 5% chance
-(Tip Build a raid farm to farm these totems)
+Vanilla Totem of Undying : 60% chance
+Totem of Thunder : 32% chance
+Totem of wolfgang : 3% chance
+Totem of the ghost : 5% chance
 
 ## Setup
 
 ### Requirments
-- Minecraft  Java Edition version 26.1.2
-- Java 25  (https://adoptium.net/temurin/releases)
-- Mod Loader : Fabric Loader (https://fabricmc.net/use/installer/)
-- Dependencies : Fabric API (https://modrinth.com/mod/fabric-api/versions)
+Minecraft  Java Edition version 26.1.2
+Java 25  (https://adoptium.net/temurin/releases)
+Mod Loader : Fabric Loader (https://fabricmc.net/use/installer/)
+Dependencies : Fabric API (https://modrinth.com/mod/fabric-api/versions)
 ### Installation guide
-- Install Java 25 and Minecraft version 1.21.11 Fabric
-- Download Fabric API and put it in your minecraft mods folder
-- Download OpTotems and paste it in your minecraft mod folder
+Install Java 25 and Minecraft version 1.21.11 Fabric
+Download Fabric API and put it in your minecraft mods folder
+Download OpTotems and paste it in your minecraft mod folder
 
 ## License
 
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+This template is available under the CC0 license.
