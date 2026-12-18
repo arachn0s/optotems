@@ -40,7 +40,7 @@ It is the most versatile out of the the 3. It sets your gamemode to spectator es
 
 <img width="640" alt="2026-12-18_16 33 50" src="https://github.com/user-attachments/assets/18b8cd9f-9877-4f34-9c2e-9e90d36f8bb1" />
 
-Best for : Escaping trapped rooms, Escaping life or death situations, Finding caves, travelling
+What i would use it for : Escaping trapped rooms, Escaping life or death situations, Finding caves, travelling, running from a fight you know you will lose
 
 ## Loot Tables Changes
 
